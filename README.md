@@ -16,5 +16,5 @@
 - 💰 Учёт расходов
 
 ## 📞 Контакты
-- Telegram: @твник
-- Email: твой@email
+- Telegram: @b0mbaleyl6
+- Email: e1.antonov@yandex.ru
