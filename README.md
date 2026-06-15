@@ -11,10 +11,12 @@
   
 
 ## 📂 Проекты
-- 🧾 Учёт заказов клиентов
-- 📦 Мини-склад
-- 💰 Учёт расходов
+
+- 📦 [Warehouse (Stock)](https://github.com/eantonov-dev/warehouse)
+- 🧾 [Client Orders](https://github.com/eantonov-dev/client-orders-1c)
+
 
 ## 📞 Контакты
 - Telegram: @b0mbaleyl6
 - Email: e1.antonov@yandex.ru
+- тел. +79933054727
